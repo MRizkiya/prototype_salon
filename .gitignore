@@ -1,0 +1,4 @@
+# Pengaturan lokal Claude Code (izin & path pribadi)
+.claude/settings.local.json
+node_modules/
+.ipynb_checkpoints/

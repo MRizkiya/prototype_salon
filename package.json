@@ -1,0 +1,13 @@
+{
+  "name": "prototype-salon-dashboard",
+  "version": "1.0.0",
+  "description": "Smart Financial & Operational Dashboard Salon Sri Ratu",
+  "main": "index.html",
+  "scripts": {
+    "start": "C:\\xampp\\php\\php.exe -S localhost:8085",
+    "dev": "C:\\xampp\\php\\php.exe -S localhost:8085"
+  },
+  "keywords": ["dashboard", "umkm", "salon", "analytics"],
+  "author": "Kelompok DSSB",
+  "license": "ISC"
+}

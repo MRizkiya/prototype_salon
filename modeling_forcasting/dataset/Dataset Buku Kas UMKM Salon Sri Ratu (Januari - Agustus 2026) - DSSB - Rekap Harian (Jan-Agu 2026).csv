@@ -1,0 +1,243 @@
+Tanggal,Bulan,Hari,Periode_Bulan,Status_Operasional,Omzet_Kotor_Rp,Biaya_Operasional_OPEX_Rp,Laba_Bersih_Harian_Rp,Setoran_QRIS_ke_Owner_Rp,Setoran_Transfer_ke_Owner_Rp,Total_Keluar_Laci_Rp,Saldo_Laci_Tertulis_Rp,Kapster_Off_Izin,Rincian_Pengeluaran_Keterangan
+2026-01-01,01 - Januari,Kamis,Periode 1 (Tgl 1-10),Libur / Tutup,0,0,0,0,0,0,,,
+2026-01-02,01 - Januari,Jumat,Periode 1 (Tgl 1-10),Libur / Tutup,0,0,0,0,0,0,,,
+2026-01-03,01 - Januari,Sabtu,Periode 1 (Tgl 1-10),Buka,210000,0,210000,0,0,0,,,
+2026-01-04,01 - Januari,Minggu,Periode 1 (Tgl 1-10),Buka,510000,1525000,-1015000,0,0,1525000,1222000,,"lampu (25,000); Gj. Ayu (1,500,000)"
+2026-01-05,01 - Januari,Senin,Periode 1 (Tgl 1-10),Buka,210000,204000,6000,0,0,204000,,Mona (Off 1),"Token (204,000)"
+2026-01-06,01 - Januari,Selasa,Periode 1 (Tgl 1-10),Buka,730000,30000,700000,0,0,30000,,,"TV. (30,000)"
+2026-01-07,01 - Januari,Rabu,Periode 1 (Tgl 1-10),Buka,990000,60000,930000,240000,0,300000,2618000,Tiara (Off 1),"lembur. (60,000); Qris. (140,000); Qris. (80,000); Qris (20,000)"
+2026-01-08,01 - Januari,Kamis,Periode 1 (Tgl 1-10),Buka,580000,2680000,-2100000,0,0,2680000,518000,Tiara (Off 2),"Gaji mona. (1,800,000); Tf. mona (880,000)"
+2026-01-09,01 - Januari,Jumat,Periode 1 (Tgl 1-10),Buka,830000,479000,351000,400000,0,879000,,,"obat bdg. (228,000); netral 2. m2. (160,000); creambath m2 + pkr (91,000); Qris. (400,000)"
+2026-01-10,01 - Januari,Sabtu,Periode 1 (Tgl 1-10),Buka,810000,0,810000,310000,0,310000,,,"Qris. (170,000); Qris (140,000)"
+2026-01-11,01 - Januari,Minggu,Periode 2 (Tgl 11-20),Buka,530000,134000,396000,0,0,134000,1365000,Ayu (Off 1),"Dios 2. (64,000); Tonic m2 + parkir. (70,000)"
+2026-01-12,01 - Januari,Senin,Periode 2 (Tgl 11-20),Buka,160000,0,160000,0,0,0,,Mona (Off 2),
+2026-01-13,01 - Januari,Selasa,Periode 2 (Tgl 11-20),Buka,540000,230000,310000,360000,0,590000,1475000,,"servis hd. (150,000); Qris. (340,000); Qris. (20,000); lembur tgl. 8. (80,000)"
+2026-01-14,01 - Januari,Rabu,Periode 2 (Tgl 11-20),Buka,20000,204000,-184000,0,0,204000,,,"Token. (204,000)"
+2026-01-15,01 - Januari,Kamis,Periode 2 (Tgl 11-20),Buka,190000,0,190000,0,0,0,,,
+2026-01-16,01 - Januari,Jumat,Periode 2 (Tgl 11-20),Buka,920000,0,920000,0,0,0,,,
+2026-01-17,01 - Januari,Sabtu,Periode 2 (Tgl 11-20),Buka,200000,0,200000,100000,0,100000,2504000,,"Qris. (100,000)"
+2026-01-18,01 - Januari,Minggu,Periode 2 (Tgl 11-20),Buka,180000,0,180000,20000,0,20000,2668000,,"Qris. (20,000)"
+2026-01-19,01 - Januari,Senin,Periode 2 (Tgl 11-20),Buka,320000,0,320000,100000,0,100000,,,"Qris. (20,000); Qris. (80,000)"
+2026-01-20,01 - Januari,Selasa,Periode 2 (Tgl 11-20),Buka,70000,10000,60000,70000,2850000,2930000,20000,,"Qris. (70,000); Tf s. (2,850,000); admin. (10,000)"
+2026-01-21,01 - Januari,Rabu,Periode 3 (Tgl 21-Akhir),Buka,500000,500000,0,70000,0,570000,0,,"Qris. (70,000); s. gaji tiara. (500,000)"
+2026-01-22,01 - Januari,Kamis,Periode 3 (Tgl 21-Akhir),Buka,20000,203000,-183000,0,0,203000,0,,"Token. (203,000)"
+2026-01-23,01 - Januari,Jumat,Periode 3 (Tgl 21-Akhir),Buka,525000,0,525000,0,0,0,,Tiara (Off 1),
+2026-01-24,01 - Januari,Sabtu,Periode 3 (Tgl 21-Akhir),Buka,490000,235000,255000,20000,0,255000,,,"Qris. (20,000); paket cat. (235,000)"
+2026-01-25,01 - Januari,Minggu,Periode 3 (Tgl 21-Akhir),Buka,380000,0,380000,0,0,0,,Mona (Izin 1),
+2026-01-26,01 - Januari,Senin,Periode 3 (Tgl 21-Akhir),Buka,750000,0,750000,0,0,0,,,
+2026-01-27,01 - Januari,Selasa,Periode 3 (Tgl 21-Akhir),Buka,310000,247000,63000,80000,0,327000,,,"Token. (203,000); Soklin. (44,000); Qris. (80,000)"
+2026-01-28,01 - Januari,Rabu,Periode 3 (Tgl 21-Akhir),Buka,190000,0,190000,0,2010000,2010000,70000,,"TF. ms. admin. (2,010,000)"
+2026-01-29,01 - Januari,Kamis,Periode 3 (Tgl 21-Akhir),Buka,450000,0,450000,210000,0,210000,,,"Qris. (60,000); Qris. (80,000); Qris. (70,000)"
+2026-01-30,01 - Januari,Jumat,Periode 3 (Tgl 21-Akhir),Buka,290000,28000,262000,0,0,28000,,,"Gas. (28,000)"
+2026-01-31,01 - Januari,Sabtu,Periode 3 (Tgl 21-Akhir),Buka,805000,731000,74000,0,0,731000,,,"Mr. (110,000); M2. (86,000); Timung 3. (45,000); Colokan + parkir. (20,000); pdam. (300,000); wifi. (170,000)"
+2026-02-01,02 - Februari,Minggu,Periode 1 (Tgl 1-10),Buka,380000,0,380000,20000,0,20000,,,"Qris. (20,000)"
+2026-02-02,02 - Februari,Senin,Periode 1 (Tgl 1-10),Buka,860000,204000,656000,0,0,204000,2135000,,"Token. (204,000)"
+2026-02-03,02 - Februari,Selasa,Periode 1 (Tgl 1-10),Buka,80000,0,80000,0,0,0,,,
+2026-02-04,02 - Februari,Rabu,Periode 1 (Tgl 1-10),Buka,1330000,3495000,-2165000,0,0,3495000,50000,,"timung cod. (155,000); Gj. Ayu. (1,500,000); Gj. mona. (1,750,000); Lembur 3. (90,000)"
+2026-02-05,02 - Februari,Kamis,Periode 1 (Tgl 1-10),Buka,530000,310000,220000,90000,180000,580000,0,,"tf (180,000); Qris. (90,000); gunting mona. (310,000)"
+2026-02-06,02 - Februari,Jumat,Periode 1 (Tgl 1-10),Buka,465000,0,465000,0,0,0,,,
+2026-02-07,02 - Februari,Sabtu,Periode 1 (Tgl 1-10),Buka,400000,0,400000,0,0,0,,,
+2026-02-08,02 - Februari,Minggu,Periode 1 (Tgl 1-10),Buka,470000,0,470000,0,60000,60000,1275000,,"tf. (60,000)"
+2026-02-09,02 - Februari,Senin,Periode 1 (Tgl 1-10),Buka,40000,210000,-170000,0,0,210000,,Ayu (Off 1),"Token + pulpen. (210,000)"
+2026-02-10,02 - Februari,Selasa,Periode 1 (Tgl 1-10),Buka,380000,0,380000,0,0,0,,,
+2026-02-11,02 - Februari,Rabu,Periode 2 (Tgl 11-20),Buka,20000,0,20000,0,0,0,,,
+2026-02-12,02 - Februari,Kamis,Periode 2 (Tgl 11-20),Buka,250000,0,250000,0,0,0,,,
+2026-02-13,02 - Februari,Jumat,Periode 2 (Tgl 11-20),Buka,690000,0,690000,100000,0,100000,2345000,,"Qris (100,000)"
+2026-02-14,02 - Februari,Sabtu,Periode 2 (Tgl 11-20),Buka,806000,947000,-141000,0,0,947000,,,"bl kasur (628,000); obatan salon. (319,000)"
+2026-02-15,02 - Februari,Minggu,Periode 2 (Tgl 11-20),Buka,290000,0,290000,20000,0,20000,2482000,,"Qris. (20,000)"
+2026-02-16,02 - Februari,Senin,Periode 2 (Tgl 11-20),Buka,1050000,120000,930000,90000,3000000,3210000,312000,Tiara (Off 2),"Qris. (90,000); servis AC. (80,000); tf. ms (3,000,000); lembur. (40,000)"
+2026-02-17,02 - Februari,Selasa,Periode 2 (Tgl 11-20),Buka,320000,0,320000,0,0,0,,,
+2026-02-18,02 - Februari,Rabu,Periode 2 (Tgl 11-20),Buka,380000,187000,193000,250000,100000,537000,475000,,"Qris. (250,000); Tf. (100,000); Thanco (117,000); servis hairdryer. (70,000)"
+2026-02-19,02 - Februari,Kamis,Periode 2 (Tgl 11-20),Buka,80000,0,80000,0,0,0,,Ayu (Off 2),
+2026-02-20,02 - Februari,Jumat,Periode 2 (Tgl 11-20),Buka,720000,0,720000,0,0,0,,,
+2026-02-21,02 - Februari,Sabtu,Periode 3 (Tgl 21-Akhir),Buka,640000,1558000,-918000,80000,0,1638000,277000,,"cod. (58,000); Qris (80,000); gaji tiara. (1,500,000)"
+2026-02-22,02 - Februari,Minggu,Periode 3 (Tgl 21-Akhir),Buka,80000,0,80000,0,0,0,,Mona (Off 2),
+2026-02-23,02 - Februari,Senin,Periode 3 (Tgl 21-Akhir),Buka,280000,0,280000,160000,0,160000,,,"Qris. (160,000)"
+2026-02-24,02 - Februari,Selasa,Periode 3 (Tgl 21-Akhir),Buka,20000,174000,-154000,0,0,174000,,,"netral m2. (85,000); Creambath. (89,000)"
+2026-02-25,02 - Februari,Rabu,Periode 3 (Tgl 21-Akhir),Buka,100000,0,100000,0,0,0,,,
+2026-02-26,02 - Februari,Kamis,Periode 3 (Tgl 21-Akhir),Buka,220000,204000,16000,70000,0,274000,,,"Token. (204,000); Qris. (70,000)"
+2026-02-27,02 - Februari,Jumat,Periode 3 (Tgl 21-Akhir),Buka,369000,0,369000,0,0,0,,,
+2026-02-28,02 - Februari,Sabtu,Periode 3 (Tgl 21-Akhir),Buka,725000,410000,315000,83000,0,493000,1385000,Tiara (Off 1),"Qris (83,000); Pdam. (250,000); Wifi. (160,000)"
+2026-03-01,03 - Maret,Minggu,Periode 1 (Tgl 1-10),Buka,928000,0,928000,0,0,0,2313000,,
+2026-03-02,03 - Maret,Senin,Periode 1 (Tgl 1-10),Buka,100000,0,100000,0,0,0,,,
+2026-03-03,03 - Maret,Selasa,Periode 1 (Tgl 1-10),Buka,103000,0,103000,0,0,0,,Mona (Izin 1),
+2026-03-04,03 - Maret,Rabu,Periode 1 (Tgl 1-10),Buka,300000,2816000,-2516000,0,0,2816000,0,,"Token. (204,000); gj. Ayu (1,500,000); gj. mona. (1,112,000)"
+2026-03-05,03 - Maret,Kamis,Periode 1 (Tgl 1-10),Buka,695000,0,695000,545000,0,545000,,,"Qris (390,000); Qris. (155,000)"
+2026-03-06,03 - Maret,Jumat,Periode 1 (Tgl 1-10),Buka,960000,780000,180000,330000,0,1110000,,,"Qris (330,000); TF mona (780,000)"
+2026-03-07,03 - Maret,Sabtu,Periode 1 (Tgl 1-10),Buka,620000,175000,445000,0,0,175000,,,"TF mona. (175,000)"
+2026-03-08,03 - Maret,Minggu,Periode 1 (Tgl 1-10),Buka,790000,33000,757000,0,0,33000,1202000,Ayu (Off 1),"lampu. (33,000)"
+2026-03-09,03 - Maret,Senin,Periode 1 (Tgl 1-10),Buka,1280000,467000,813000,0,60000,527000,1955000,,"creambath m2, mask, tonic (467,000); TF (60,000)"
+2026-03-10,03 - Maret,Selasa,Periode 1 (Tgl 1-10),Buka,180000,45000,135000,0,0,45000,,,"lembur. (45,000)"
+2026-03-11,03 - Maret,Rabu,Periode 2 (Tgl 11-20),Buka,440000,0,440000,0,0,0,2530000,Tiara (Off 2),
+2026-03-12,03 - Maret,Kamis,Periode 2 (Tgl 11-20),Buka,775000,10000,765000,10000,3200000,3220000,,,"Qris. (10,000); TF. mbak sri. (3,200,000); admin. (10,000)"
+2026-03-13,03 - Maret,Jumat,Periode 2 (Tgl 11-20),Buka,530000,56000,474000,130000,0,186000,,,"Ongkir paket. (56,000); Qris. (130,000)"
+2026-03-14,03 - Maret,Sabtu,Periode 2 (Tgl 11-20),Buka,1920000,30000,1890000,210000,0,240000,,,"Qris. (140,000); Qris. (70,000); lembur 2. (30,000)"
+2026-03-15,03 - Maret,Minggu,Periode 2 (Tgl 11-20),Buka,1810000,0,1810000,185000,0,185000,,,"Qris. (135,000); Qris (50,000)"
+2026-03-16,03 - Maret,Senin,Periode 2 (Tgl 11-20),Buka,1670000,0,1670000,0,0,0,,,
+2026-03-17,03 - Maret,Selasa,Periode 2 (Tgl 11-20),Buka,1430000,1230000,200000,800000,0,2030000,,,"Qris. (90,000); Token. (500,000); obat. (500,000); lembur 2. (30,000); lembur Ayu. (70,000); lembur mona. (130,000); Qris. (710,000)"
+2026-03-18,03 - Maret,Rabu,Periode 2 (Tgl 11-20),Buka,1060000,30000,1030000,0,0,30000,340000,,"lembur m. t. (30,000)"
+2026-03-19,03 - Maret,Kamis,Periode 2 (Tgl 11-20),Buka,1320000,30000,1290000,0,0,30000,340000,Ayu (Izin 1),"lembur mona. tiara. (30,000)"
+2026-03-20,03 - Maret,Jumat,Periode 2 (Tgl 11-20),Buka,900000,0,900000,0,0,0,,,
+2026-03-21,03 - Maret,Sabtu,Periode 3 (Tgl 21-Akhir),Libur / Tutup,0,0,0,0,0,0,,,
+2026-03-22,03 - Maret,Minggu,Periode 3 (Tgl 21-Akhir),Libur / Tutup,0,0,0,0,0,0,,,
+2026-03-23,03 - Maret,Senin,Periode 3 (Tgl 21-Akhir),Libur / Tutup,0,0,0,0,0,0,,,
+2026-03-24,03 - Maret,Selasa,Periode 3 (Tgl 21-Akhir),Buka,760000,1450000,-690000,0,0,1450000,520000,,"Gaji Tiara. (1,450,000)"
+2026-03-25,03 - Maret,Rabu,Periode 3 (Tgl 21-Akhir),Buka,760000,38000,722000,0,170000,208000,,,"tf. (170,000); laundry. handuk. (38,000)"
+2026-03-26,03 - Maret,Kamis,Periode 3 (Tgl 21-Akhir),Buka,210000,0,210000,0,0,0,,,
+2026-03-27,03 - Maret,Jumat,Periode 3 (Tgl 21-Akhir),Buka,670000,0,670000,0,670000,670000,,,"tf. (670,000)"
+2026-03-28,03 - Maret,Sabtu,Periode 3 (Tgl 21-Akhir),Buka,1305000,0,1305000,670000,0,670000,2637000,,"Qris. (670,000)"
+2026-03-29,03 - Maret,Minggu,Periode 3 (Tgl 21-Akhir),Buka,820000,30000,790000,0,3200000,3230000,177000,,"Tf. ms. (3,200,000); Bonus mona. (30,000)"
+2026-03-30,03 - Maret,Senin,Periode 3 (Tgl 21-Akhir),Buka,350000,0,350000,0,0,0,,Tiara (Off 1),
+2026-03-31,03 - Maret,Selasa,Periode 3 (Tgl 21-Akhir),Buka,900000,760000,140000,0,0,760000,,,"servis lampu. (100,000); lembur. 3. (60,000); pdam. (280,000); wifi. (320,000)"
+2026-04-01,04 - April,Rabu,Periode 1 (Tgl 1-10),Buka,235000,140000,95000,0,0,140000,,,"Token. (100,000); Tf pipin. (40,000)"
+2026-04-02,04 - April,Kamis,Periode 1 (Tgl 1-10),Buka,680000,1035000,-355000,120000,0,1155000,,,"Tf. bon weldone. (783,000); Qris. (120,000); obat salon. (250,000); prkr. (2,000)"
+2026-04-03,04 - April,Jumat,Periode 1 (Tgl 1-10),Buka,740000,0,740000,0,0,0,241000,,
+2026-04-04,04 - April,Sabtu,Periode 1 (Tgl 1-10),Buka,180000,2003000,-1823000,0,0,2003000,587000,Ayu (Off 1),"servis AC. (100,000); token. (103,000); Gj. mona (1,800,000)"
+2026-04-05,04 - April,Minggu,Periode 1 (Tgl 1-10),Buka,340000,24000,316000,0,0,24000,903000,Ayu (Off 2),"tisu + sarung tangan (24,000)"
+2026-04-06,04 - April,Senin,Periode 1 (Tgl 1-10),Buka,400000,1226000,-826000,0,0,1226000,77000,,"pedi lak. (26,000); duit Ayu. (1,200,000)"
+2026-04-07,04 - April,Selasa,Periode 1 (Tgl 1-10),Buka,200000,0,200000,140000,0,140000,,,"Qris (140,000)"
+2026-04-08,04 - April,Rabu,Periode 1 (Tgl 1-10),Buka,270000,400000,-130000,0,0,400000,7000,,"Tf gk. mona. (400,000)"
+2026-04-09,04 - April,Kamis,Periode 1 (Tgl 1-10),Buka,840000,30000,810000,610000,0,640000,,,"Qris (20,000); Qris (90,000); Qris (500,000); lembur m. (30,000)"
+2026-04-10,04 - April,Jumat,Periode 1 (Tgl 1-10),Buka,100000,0,100000,0,0,0,,Ayu (Izin 1),
+2026-04-11,04 - April,Sabtu,Periode 2 (Tgl 11-20),Buka,180000,0,180000,100000,0,100000,,Ayu (Izin 2),"Qris (100,000)"
+2026-04-12,04 - April,Minggu,Periode 2 (Tgl 11-20),Buka,810000,110000,700000,0,0,110000,,Ayu (Izin 3),"lembur T dan M. (110,000)"
+2026-04-13,04 - April,Senin,Periode 2 (Tgl 11-20),Buka,420000,0,420000,0,0,0,,,
+2026-04-14,04 - April,Selasa,Periode 2 (Tgl 11-20),Buka,260000,105000,155000,0,0,105000,1662000,,"Token. (105,000)"
+2026-04-15,04 - April,Rabu,Periode 2 (Tgl 11-20),Buka,370000,0,370000,0,0,0,,Ayu (Izin 4),
+2026-04-16,04 - April,Kamis,Periode 2 (Tgl 11-20),Buka,190000,43000,147000,0,2000000,2043000,,,"Soklin. Sunlight. (43,000); Tf. m. s. (2,000,000)"
+2026-04-17,04 - April,Jumat,Periode 2 (Tgl 11-20),Buka,460000,305000,155000,0,0,305000,,,"shampo. cat. 3. (205,000); Token. (100,000)"
+2026-04-18,04 - April,Sabtu,Periode 2 (Tgl 11-20),Buka,690000,231000,459000,190000,0,421000,509000,Tiara (Off 2),"paket bio + mona. (81,000); sampah. 3 bln. (150,000); Qris (110,000); Qris (80,000)"
+2026-04-19,04 - April,Minggu,Periode 2 (Tgl 11-20),Buka,620000,0,620000,110000,0,110000,,,"Qris. (110,000)"
+2026-04-20,04 - April,Senin,Periode 2 (Tgl 11-20),Buka,1210000,0,1210000,120000,0,120000,2119000,,"Qris (120,000)"
+2026-04-21,04 - April,Selasa,Periode 3 (Tgl 21-Akhir),Buka,880000,1850000,-970000,0,0,1850000,1149000,Ayu (Izin 5),"Bliching 3. (49,000); creambath. (110,000); mask m2. (108,000); park. (3,000); G. tiara. (1,500,000); lembur 2. (80,000)"
+2026-04-22,04 - April,Rabu,Periode 3 (Tgl 21-Akhir),Buka,270000,208000,62000,0,0,208000,1211000,,"Cod. paket. (192,000); kapas (9,000); cotton bud. (7,000)"
+2026-04-23,04 - April,Kamis,Periode 3 (Tgl 21-Akhir),Buka,420000,0,420000,0,0,0,,,
+2026-04-24,04 - April,Jumat,Periode 3 (Tgl 21-Akhir),Buka,500000,105000,395000,0,0,105000,,Tiara (Off 1),"Token. (105,000)"
+2026-04-25,04 - April,Sabtu,Periode 3 (Tgl 21-Akhir),Buka,920000,573000,347000,30000,0,603000,,Ayu (Izin 6),"susu p. 1a. (38,000); Bonding. (228,000); Condi. (103,000); Stp. 2. m2. (2) (160,000); penyegar sari. sa. (40,000); Silet. (4,000); Qris. (30,000)"
+2026-04-26,04 - April,Minggu,Periode 3 (Tgl 21-Akhir),Buka,760000,105000,655000,0,0,105000,3000000,,"Token. (105,000)"
+2026-04-27,04 - April,Senin,Periode 3 (Tgl 21-Akhir),Buka,20000,20000,0,20000,2800000,2840000,180000,,"Qris. (20,000); Tf. m. s. (2,800,000); Biaya. (20,000)"
+2026-04-28,04 - April,Selasa,Periode 3 (Tgl 21-Akhir),Buka,330000,0,330000,0,0,0,,Ayu (Izin 7),
+2026-04-29,04 - April,Rabu,Periode 3 (Tgl 21-Akhir),Buka,220000,0,220000,120000,0,120000,,Mona (Off 2),"Qris. (120,000)"
+2026-04-30,04 - April,Kamis,Periode 3 (Tgl 21-Akhir),Buka,310000,844000,-534000,0,0,844000,79000,,"masker. (20,000); cod. creambath. (345,000); cod. bonding. (379,000); Token. (100,000)"
+2026-05-01,05 - Mei,Jumat,Periode 1 (Tgl 1-10),Buka,740000,130000,610000,0,0,130000,689000,,"Beli Bliching. (117,000); plastik sampah. (13,000)"
+2026-05-02,05 - Mei,Sabtu,Periode 1 (Tgl 1-10),Buka,260000,40000,220000,220000,0,260000,,Ayu (Izin 8),"lembur mona. (40,000); Qris (220,000)"
+2026-05-03,05 - Mei,Minggu,Periode 1 (Tgl 1-10),Buka,550000,0,550000,0,0,0,,Ayu (Izin 9),
+2026-05-04,05 - Mei,Senin,Periode 1 (Tgl 1-10),Buka,20000,1072000,-1052000,0,0,1072000,187000,,"molto (22,000); Gj. Ayu. (1,050,000)"
+2026-05-05,05 - Mei,Selasa,Periode 1 (Tgl 1-10),Buka,130000,0,130000,110000,0,110000,,,"Qris (110,000)"
+2026-05-06,05 - Mei,Rabu,Periode 1 (Tgl 1-10),Buka,180000,200000,-20000,0,0,200000,,,"tf mona. (200,000)"
+2026-05-07,05 - Mei,Kamis,Periode 1 (Tgl 1-10),Buka,360000,0,360000,220000,0,220000,,Tiara (Off 2),"Qris. (220,000)"
+2026-05-08,05 - Mei,Jumat,Periode 1 (Tgl 1-10),Buka,270000,100000,170000,20000,0,120000,477000,,"Token. (100,000); Qris. (20,000)"
+2026-05-09,05 - Mei,Sabtu,Periode 1 (Tgl 1-10),Buka,1080000,785000,295000,710000,0,1495000,62000,,"Qris. (570,000); Qris. (140,000); lembur mona. (30,000); lembur tiara. (20,000); Tf. mona. (735,000)"
+2026-05-10,05 - Mei,Minggu,Periode 1 (Tgl 1-10),Buka,260000,32000,228000,90000,0,122000,,,"Cat. (32,000); Qris. (90,000)"
+2026-05-11,05 - Mei,Senin,Periode 2 (Tgl 11-20),Buka,390000,0,390000,260000,0,260000,330000,,"Qris. (210,000); Qris. (50,000)"
+2026-05-12,05 - Mei,Selasa,Periode 2 (Tgl 11-20),Buka,440000,0,440000,0,0,0,770000,,
+2026-05-13,05 - Mei,Rabu,Periode 2 (Tgl 11-20),Buka,330000,0,330000,0,0,0,,Mona (Off 1),
+2026-05-14,05 - Mei,Kamis,Periode 2 (Tgl 11-20),Buka,1720000,126000,1594000,570000,0,696000,2124000,,"Bonus tiara. (20,000); Qris. (20,000); Qris. (550,000); Bonus tiara. (30,000); Paket y2000. (76,000)"
+2026-05-15,05 - Mei,Jumat,Periode 2 (Tgl 11-20),Buka,270000,60000,210000,0,0,60000,,,"lembur tiara. (30,000); ongkir taksi (30,000)"
+2026-05-16,05 - Mei,Sabtu,Periode 2 (Tgl 11-20),Buka,290000,20000,270000,0,0,20000,,,"ongkir taksi (20,000)"
+2026-05-17,05 - Mei,Minggu,Periode 2 (Tgl 11-20),Buka,220000,205000,15000,0,0,205000,,Reka (Off 1),"Token. (205,000)"
+2026-05-18,05 - Mei,Senin,Periode 2 (Tgl 11-20),Buka,430000,40000,390000,0,0,40000,,,"lembur mona. (40,000)"
+2026-05-19,05 - Mei,Selasa,Periode 2 (Tgl 11-20),Buka,190000,0,190000,0,0,0,,,
+2026-05-20,05 - Mei,Rabu,Periode 2 (Tgl 11-20),Buka,180000,1500000,-1320000,80000,0,1580000,1829000,,"Qris (80,000); Gj. Tiara (1,500,000)"
+2026-05-21,05 - Mei,Kamis,Periode 3 (Tgl 21-Akhir),Buka,910000,137700,772300,0,0,137700,,,"servis lampu. (115,000); Tisu. 2. (22,700)"
+2026-05-22,05 - Mei,Jumat,Periode 3 (Tgl 21-Akhir),Buka,130000,17000,113000,0,0,17000,,,"Laundry. (17,000)"
+2026-05-23,05 - Mei,Sabtu,Periode 3 (Tgl 21-Akhir),Buka,680000,30000,650000,90000,0,120000,,,"lembur Tiara. (30,000); Qris. (90,000)"
+2026-05-24,05 - Mei,Minggu,Periode 3 (Tgl 21-Akhir),Buka,610000,0,610000,0,0,0,,,
+2026-05-25,05 - Mei,Senin,Periode 3 (Tgl 21-Akhir),Buka,640000,0,640000,0,0,0,,,
+2026-05-26,05 - Mei,Selasa,Periode 3 (Tgl 21-Akhir),Buka,590000,0,590000,0,0,0,,Mona (Off 2),
+2026-05-27,05 - Mei,Rabu,Periode 3 (Tgl 21-Akhir),Libur / Tutup,0,0,0,0,0,0,,,
+2026-05-28,05 - Mei,Kamis,Periode 3 (Tgl 21-Akhir),Libur / Tutup,0,0,0,0,0,0,,,
+2026-05-29,05 - Mei,Jumat,Periode 3 (Tgl 21-Akhir),Libur / Tutup,0,0,0,0,0,0,,,
+2026-05-30,05 - Mei,Sabtu,Periode 3 (Tgl 21-Akhir),Buka,100000,0,100000,0,0,0,,,
+2026-05-31,05 - Mei,Minggu,Periode 3 (Tgl 21-Akhir),Buka,120000,0,120000,0,0,0,,Reka (Off 2),
+2026-06-01,06 - Juni,Senin,Periode 1 (Tgl 1-10),Buka,869000,0,869000,430000,0,430000,439000,,"Qris (50,000); Qris (380,000)"
+2026-06-02,06 - Juni,Selasa,Periode 1 (Tgl 1-10),Buka,112000,50000,62000,0,0,50000,,,"bayar tiara (50,000)"
+2026-06-03,06 - Juni,Rabu,Periode 1 (Tgl 1-10),Buka,630000,152000,478000,0,0,152000,,,"penyegar, susu p., shampo. (152,000)"
+2026-06-04,06 - Juni,Kamis,Periode 1 (Tgl 1-10),Buka,86000,1000000,-914000,0,0,1000000,59000,,"gaji mona. (1,000,000)"
+2026-06-05,06 - Juni,Jumat,Periode 1 (Tgl 1-10),Buka,392000,0,392000,40000,0,40000,411000,,"Qris. (40,000)"
+2026-06-06,06 - Juni,Sabtu,Periode 1 (Tgl 1-10),Buka,456000,800000,-344000,0,0,800000,67000,,"Tf. mona. (400,000); mona. (400,000)"
+2026-06-07,06 - Juni,Minggu,Periode 1 (Tgl 1-10),Buka,1236000,100000,1136000,0,0,100000,,,"listrik servis. (40,000); l. tiara. (10,000); l. reka. (25,000); l. mona. (25,000)"
+2026-06-08,06 - Juni,Senin,Periode 1 (Tgl 1-10),Buka,260000,0,260000,180000,0,180000,,Tiara (Off 2),"Qris. (180,000)"
+2026-06-09,06 - Juni,Selasa,Periode 1 (Tgl 1-10),Libur / Tutup,0,0,0,0,0,0,,,
+2026-06-10,06 - Juni,Rabu,Periode 1 (Tgl 1-10),Buka,555000,25000,530000,135000,0,160000,1668000,,"Qris (135,000); L. Reka. (15,000); L. Tiara. (10,000)"
+2026-06-11,06 - Juni,Kamis,Periode 2 (Tgl 11-20),Buka (Nihil Omzet),0,1495000,-1495000,0,0,1495000,183000,,"gaji Reka. (750,000); cat. mona. (745,000)"
+2026-06-12,06 - Juni,Jumat,Periode 2 (Tgl 11-20),Buka,953000,0,953000,83000,0,83000,,,"Qris. (83,000)"
+2026-06-13,06 - Juni,Sabtu,Periode 2 (Tgl 11-20),Buka,558000,155000,403000,153000,0,308000,1303000,,"l. Reka. (45,000); l. mona. (80,000); makan. (30,000); Qris. (153,000)"
+2026-06-14,06 - Juni,Minggu,Periode 2 (Tgl 11-20),Buka,20000,0,20000,0,0,0,,Reka (Off 1),
+2026-06-15,06 - Juni,Senin,Periode 2 (Tgl 11-20),Buka,493000,0,493000,180000,0,180000,,,"Qris (180,000)"
+2026-06-16,06 - Juni,Selasa,Periode 2 (Tgl 11-20),Buka,416000,0,416000,17000,0,17000,2037000,,"Qris. (17,000)"
+2026-06-17,06 - Juni,Rabu,Periode 2 (Tgl 11-20),Buka,362000,0,362000,0,0,0,2399000,,
+2026-06-18,06 - Juni,Kamis,Periode 2 (Tgl 11-20),Buka,90000,0,90000,90000,0,90000,,,"Qris (90,000)"
+2026-06-19,06 - Juni,Jumat,Periode 2 (Tgl 11-20),Buka,258000,0,258000,130000,0,130000,,,"Qris (130,000)"
+2026-06-20,06 - Juni,Sabtu,Periode 2 (Tgl 11-20),Buka,950000,150000,800000,637000,0,787000,,,"Netral, Dios 2, Silet. (150,000); Qris. (137,000); Qris. (320,000); Qris tarik tunai. (180,000)"
+2026-06-21,06 - Juni,Minggu,Periode 3 (Tgl 21-Akhir),Buka,20000,0,20000,0,0,0,,,
+2026-06-22,06 - Juni,Senin,Periode 3 (Tgl 21-Akhir),Buka,20000,0,20000,0,0,0,,,
+2026-06-23,06 - Juni,Selasa,Periode 3 (Tgl 21-Akhir),Buka,262000,2550000,-2288000,0,0,2550000,,Reka (Off 2),"Gj. tiara. (2,500,000); Lembur. 2. (50,000)"
+2026-06-24,06 - Juni,Rabu,Periode 3 (Tgl 21-Akhir),Buka (Nihil Omzet),0,342000,-342000,0,0,342000,102000,,"bon. cat. (342,000)"
+2026-06-25,06 - Juni,Kamis,Periode 3 (Tgl 21-Akhir),Buka,206000,0,206000,163000,0,163000,,,"Qris. (163,000)"
+2026-06-26,06 - Juni,Jumat,Periode 3 (Tgl 21-Akhir),Buka,100000,0,100000,0,0,0,,,
+2026-06-27,06 - Juni,Sabtu,Periode 3 (Tgl 21-Akhir),Buka,150000,89000,61000,0,0,89000,416000,,"creambath m2 (89,000)"
+2026-06-28,06 - Juni,Minggu,Periode 3 (Tgl 21-Akhir),Buka,480000,120000,360000,227000,0,347000,,Mona (Izin 1),"bayaran iyah. (120,000); Qris. (164,000); Qris. (63,000)"
+2026-06-29,06 - Juni,Senin,Periode 3 (Tgl 21-Akhir),Buka,585000,0,585000,20000,0,20000,,,"Qris. (20,000)"
+2026-06-30,06 - Juni,Selasa,Periode 3 (Tgl 21-Akhir),Buka,206000,0,206000,0,0,0,,Reka (Izin 1),
+2026-07-01,07 - Juli,Rabu,Periode 1 (Tgl 1-10),Buka,840000,0,840000,40000,0,40000,,,"Qris (40,000)"
+2026-07-02,07 - Juli,Kamis,Periode 1 (Tgl 1-10),Buka,10000,20000,-10000,0,1000000,1020000,,,"Tf mbak s. (1,000,000); mona. (20,000)"
+2026-07-03,07 - Juli,Jumat,Periode 1 (Tgl 1-10),Buka,710000,0,710000,0,0,0,,,
+2026-07-04,07 - Juli,Sabtu,Periode 1 (Tgl 1-10),Buka,1010000,203000,807000,610000,0,813000,,,"Qris. (610,000); Token. (203,000)"
+2026-07-05,07 - Juli,Minggu,Periode 1 (Tgl 1-10),Buka (Nihil Omzet),0,0,0,0,0,0,,,
+2026-07-06,07 - Juli,Senin,Periode 1 (Tgl 1-10),Buka,180000,2514000,-2334000,90000,0,2604000,,,"Qris. (90,000); creambath m2. 2 + air. (298,000); Gj. mona. (1,500,000); tf. mona. (250,000); Token. (200,000); ongkir. yg. (200,000); cat. (66,000)"
+2026-07-07,07 - Juli,Selasa,Periode 1 (Tgl 1-10),Buka,190000,200000,-10000,120000,0,320000,,,"Qris. (120,000); Servis AC. (200,000)"
+2026-07-08,07 - Juli,Rabu,Periode 1 (Tgl 1-10),Buka,280000,0,280000,0,0,0,,,
+2026-07-09,07 - Juli,Kamis,Periode 1 (Tgl 1-10),Buka,290000,0,290000,0,0,0,,Reka (Izin 2),
+2026-07-10,07 - Juli,Jumat,Periode 1 (Tgl 1-10),Buka,250000,0,250000,0,0,0,,,
+2026-07-11,07 - Juli,Sabtu,Periode 2 (Tgl 11-20),Buka,1580000,0,1580000,520000,0,520000,,,"Qr. (70,000); Qr. (450,000)"
+2026-07-12,07 - Juli,Minggu,Periode 2 (Tgl 11-20),Buka,380000,0,380000,120000,0,120000,,,"Qr. (50,000); Qr. (70,000)"
+2026-07-13,07 - Juli,Senin,Periode 2 (Tgl 11-20),Buka,360000,0,360000,90000,0,90000,,Reka (Off 1),"Qr. (90,000)"
+2026-07-14,07 - Juli,Selasa,Periode 2 (Tgl 11-20),Buka,70000,0,70000,100000,0,100000,,,"Qr. (70,000); Tarik tunai. (30,000)"
+2026-07-15,07 - Juli,Rabu,Periode 2 (Tgl 11-20),Buka,1230000,160000,1070000,680000,0,840000,,,"Qris. (110,000); Qris. (570,000); kas iyah (80,000); lembur mona. (80,000)"
+2026-07-16,07 - Juli,Kamis,Periode 2 (Tgl 11-20),Buka (Nihil Omzet),0,502000,-502000,0,0,502000,,,"Token. (502,000)"
+2026-07-17,07 - Juli,Jumat,Periode 2 (Tgl 11-20),Buka,240000,0,240000,20000,0,20000,548000,,"Qris. (20,000)"
+2026-07-18,07 - Juli,Sabtu,Periode 2 (Tgl 11-20),Buka,20000,8000,12000,0,0,8000,,Reka (Izin 1),"sarung tangan. (8,000)"
+2026-07-19,07 - Juli,Minggu,Periode 2 (Tgl 11-20),Buka,430000,82000,348000,0,900000,982000,28000,,"Paket. (56,000); Angsulan. (6,000); tf. ms. (900,000); ongkir mona. (20,000)"
+2026-07-20,07 - Juli,Senin,Periode 2 (Tgl 11-20),Buka,430000,170000,260000,210000,0,380000,,Reka (Izin 2),"Qris. (80,000); Qris. (40,000); paket. (100,000); Qris. (90,000); iyah. (70,000)"
+2026-07-21,07 - Juli,Selasa,Periode 3 (Tgl 21-Akhir),Buka,90000,0,90000,90000,0,90000,,,"Qris. (90,000)"
+2026-07-22,07 - Juli,Rabu,Periode 3 (Tgl 21-Akhir),Buka,440000,70000,370000,250000,0,320000,,Mona (Off 1),"Qris. (250,000); bayar iyah. (70,000)"
+2026-07-23,07 - Juli,Kamis,Periode 3 (Tgl 21-Akhir),Buka,120000,283000,-163000,0,0,283000,,,"Spanduk. (30,000); Sampo (109,000); Toner Bio. (68,000); Penyegar Bio. (63,000); parkir. (3,000); ojek. t. (10,000)"
+2026-07-24,07 - Juli,Jumat,Periode 3 (Tgl 21-Akhir),Buka,60000,0,60000,0,0,0,,,
+2026-07-25,07 - Juli,Sabtu,Periode 3 (Tgl 21-Akhir),Buka,250000,0,250000,0,0,0,345000,,
+2026-07-26,07 - Juli,Minggu,Periode 3 (Tgl 21-Akhir),Buka,350000,0,350000,100000,0,100000,575000,,"Qris. (100,000)"
+2026-07-27,07 - Juli,Senin,Periode 3 (Tgl 21-Akhir),Buka,340000,0,340000,0,0,0,,,
+2026-07-28,07 - Juli,Selasa,Periode 3 (Tgl 21-Akhir),Buka,90000,0,90000,0,994000,994000,,,"Tf. mbak. (994,000)"
+2026-07-29,07 - Juli,Rabu,Periode 3 (Tgl 21-Akhir),Buka,310000,20000,290000,130000,0,150000,26000,,"Qris. (130,000); mona. (20,000)"
+2026-07-30,07 - Juli,Kamis,Periode 3 (Tgl 21-Akhir),Buka,150000,15000,135000,0,0,15000,,,"Tisu. (15,000)"
+2026-07-31,07 - Juli,Jumat,Periode 3 (Tgl 21-Akhir),Buka (Nihil Omzet),0,0,0,0,0,0,161000,,
+2026-08-01,08 - Agustus,Sabtu,Periode 1 (Tgl 1-10),Buka,300000,205000,95000,120000,0,325000,,,"Token. (205,000); Qris. (120,000)"
+2026-08-02,08 - Agustus,Minggu,Periode 1 (Tgl 1-10),Buka,290000,100000,190000,20000,0,120000,,Mona (Off 1),"Qris. (20,000); iyah. (100,000)"
+2026-08-03,08 - Agustus,Senin,Periode 1 (Tgl 1-10),Buka,10000,0,10000,0,0,0,,,
+2026-08-04,08 - Agustus,Selasa,Periode 1 (Tgl 1-10),Buka,440000,756000,-316000,0,0,756000,,,"G. mona. (756,000)"
+2026-08-05,08 - Agustus,Rabu,Periode 1 (Tgl 1-10),Buka,170000,0,170000,170000,0,170000,,,"Qris. (170,000)"
+2026-08-06,08 - Agustus,Kamis,Periode 1 (Tgl 1-10),Buka,20000,0,20000,0,0,0,,,
+2026-08-07,08 - Agustus,Jumat,Periode 1 (Tgl 1-10),Buka,50000,0,50000,0,0,0,,,
+2026-08-08,08 - Agustus,Sabtu,Periode 1 (Tgl 1-10),Buka,1427500,945000,482500,552500,0,1497500,,,"Qris. (552,500); tf mona. (945,000)"
+2026-08-09,08 - Agustus,Minggu,Periode 1 (Tgl 1-10),Buka,380000,200000,180000,100000,0,300000,,,"Qris. (100,000); obat salon. (200,000)"
+2026-08-10,08 - Agustus,Senin,Periode 1 (Tgl 1-10),Buka,720000,0,720000,220000,0,220000,,,"Qris. (100,000); Qris (120,000)"
+2026-08-11,08 - Agustus,Selasa,Periode 2 (Tgl 11-20),Buka,270000,600000,-330000,250000,0,850000,,,"Qris. (130,000); Qris. (120,000); l. mona. (20,000); G. Reka. (580,000)"
+2026-08-12,08 - Agustus,Rabu,Periode 2 (Tgl 11-20),Buka,310000,0,310000,130000,0,130000,,,"Qris. (130,000)"
+2026-08-13,08 - Agustus,Kamis,Periode 2 (Tgl 11-20),Buka,160000,0,160000,0,0,0,340000,,
+2026-08-14,08 - Agustus,Jumat,Periode 2 (Tgl 11-20),Buka (Nihil Omzet),0,0,0,0,0,0,340000,,
+2026-08-15,08 - Agustus,Sabtu,Periode 2 (Tgl 11-20),Buka,140000,340000,-200000,140000,0,480000,0,,"Qris. (140,000); Tf mona. (340,000)"
+2026-08-16,08 - Agustus,Minggu,Periode 2 (Tgl 11-20),Buka,650000,0,650000,430000,0,430000,220000,Reka (Off 1),"Qris. (190,000); Qris. (240,000)"
+2026-08-17,08 - Agustus,Senin,Periode 2 (Tgl 11-20),Buka (Nihil Omzet),0,60000,-60000,0,0,60000,,Mitha (Off 1),"Tf. mona. (60,000)"
+2026-08-18,08 - Agustus,Selasa,Periode 2 (Tgl 11-20),Buka,150000,105000,45000,0,0,105000,,,"Token. (105,000)"
+2026-08-19,08 - Agustus,Rabu,Periode 2 (Tgl 11-20),Buka,80000,0,80000,80000,0,80000,,,"Qris. (80,000)"
+2026-08-20,08 - Agustus,Kamis,Periode 2 (Tgl 11-20),Buka,140000,0,140000,0,0,0,,,
+2026-08-21,08 - Agustus,Jumat,Periode 3 (Tgl 21-Akhir),Buka,20000,205000,-185000,0,0,205000,,,"Token. (205,000)"
+2026-08-22,08 - Agustus,Sabtu,Periode 3 (Tgl 21-Akhir),Buka,340000,0,340000,0,0,0,500000,Reka (Off 2),
+2026-08-23,08 - Agustus,Minggu,Periode 3 (Tgl 21-Akhir),Buka,420000,0,420000,354000,0,354000,,Reka (Izin 1),"Qris. (64,000); Qris. (100,000); Qris. masker + Qris (190,000)"
+2026-08-24,08 - Agustus,Senin,Periode 3 (Tgl 21-Akhir),Buka,362000,20000,342000,210000,0,230000,,,"Qris (210,000); lembur mona. (20,000)"
+2026-08-25,08 - Agustus,Selasa,Periode 3 (Tgl 21-Akhir),Buka,148000,60000,88000,0,0,60000,,Mona (Off 1),"bayar iyah. (60,000)"
+2026-08-26,08 - Agustus,Rabu,Periode 3 (Tgl 21-Akhir),Buka,58000,0,58000,0,0,0,,Mitha (Off 2),
+2026-08-27,08 - Agustus,Kamis,Periode 3 (Tgl 21-Akhir),Buka,440000,0,440000,0,0,0,,,
+2026-08-28,08 - Agustus,Jumat,Periode 3 (Tgl 21-Akhir),Buka,96000,200000,-104000,0,0,200000,,,"kas bon mona. (200,000)"
+2026-08-29,08 - Agustus,Sabtu,Periode 3 (Tgl 21-Akhir),Buka,724000,159000,565000,294000,0,453000,,,"obat creambath m2. (89,000); Qris. (104,000); Qris. (190,000); perbaikan listrik. (70,000)"
+2026-08-30,08 - Agustus,Minggu,Periode 3 (Tgl 21-Akhir),Buka,1058000,296000,762000,186000,0,482000,2014000,Reka (Izin 2),"Qris. (90,000); Qris. (96,000); Toning 2 (156,000); lembur mona + mitha. (140,000)"

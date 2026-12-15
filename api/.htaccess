@@ -1,0 +1,4 @@
+# Simpan/hapus data hanya boleh dari komputer ini (tidak ada login).
+<Files "harian.php">
+    Require local
+</Files>
